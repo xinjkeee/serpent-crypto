@@ -1,0 +1,15 @@
+# Отчёт и исходные материалы задания (не включать в репозиторий)
+report/
+*.docx
+*.pptx
+*.pdf
+
+# Временные выходные файлы шифрования
+sample_files/out/
+
+# Python / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
